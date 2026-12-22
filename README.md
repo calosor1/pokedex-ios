@@ -1,7 +1,5 @@
 # Pokédex for iOS
 
-[![iOS tests](https://github.com/calosor1/pokedex-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/calosor1/pokedex-ios/actions/workflows/ci.yml)
-
 A native, English-language Pokédex built with SwiftUI, SwiftData, and AVFoundation.
 Browse the original 151 Pokémon, explore their evolution families, and discover
 Pokémon by scanning QR codes.
@@ -90,8 +88,7 @@ Scripts/test.sh
 The suite uses stubbed HTTP responses and in-memory SwiftData, so tests run
 without live API access. Coverage includes API fallback and retries, evolution
 order and branches, search/filter combinations, favorite preservation, QR URL
-validation and redirects, and authentication responses. GitHub Actions runs the
-same script on pushes and pull requests.
+validation and redirects, and authentication responses.
 
 For screenshot instructions and physical-device checks, see
 [Testing and screenshots](docs/TESTING.md).
