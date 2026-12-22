@@ -18,6 +18,18 @@ struct CatalogView: View {
         NavigationStack(path: $path) {
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
+                    Spacer()
+                    Menu {
+                        Toggle("ID descending", isOn: $model.descending)
+                        Toggle("Favorites only", isOn: $model.favoritesOnly)
+                        Button("Filter by type", systemImage: "number") { showsTypeFilter = true }
+                    } label: {
+                        Image(systemName: "slider.horizontal.3").font(.title2).padding(8)
+                    }
+                    .tint(.black)
+                    .accessibilityLabel("Sort and filter")
+                }
+                HStack {
                     VStack(alignment: .leading, spacing: 4) {
                         Text("Pokédex").font(.largeTitle.bold())
                         Text("Search for a Pokémon by name").foregroundStyle(.gray).font(.subheadline)
@@ -66,6 +78,7 @@ struct CatalogView: View {
             .padding(.top, 10)
             .navigationDestination(for: Int.self) { ContentUnavailableView("Pokémon #\($0)", systemImage: "sparkles") }
             .task { await model.load(context: context) }
+            .sheet(isPresented: $showsTypeFilter) { TypeFilterView(selectedTypes: $model.selectedTypes) }
         }
         .tint(.black)
     }
