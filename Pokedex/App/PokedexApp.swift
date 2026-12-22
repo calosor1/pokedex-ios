@@ -9,7 +9,7 @@ struct PokedexApp: App {
         WindowGroup {
             switch persistence {
             case .success(let container):
-                CatalogView().modelContainer(container)
+                RootView().modelContainer(container)
             case .failure:
                 ContentUnavailableView("Storage unavailable", systemImage: "externaldrive.badge.exclamationmark",
                                        description: Text("Unable to open local data. Please restart the app."))
