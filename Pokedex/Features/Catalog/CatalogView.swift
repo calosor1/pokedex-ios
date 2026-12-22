@@ -50,7 +50,10 @@ struct CatalogView: View {
                     .padding(.horizontal)
                     .padding(.vertical, 12)
                     .background(Color(.systemGray6), in: RoundedRectangle(cornerRadius: 15))
-
+                    NavigationLink(value: Route.scanner(nil)) {
+                        Image(systemName: "qrcode.viewfinder").font(.largeTitle).padding(5).tint(.black)
+                    }
+                    .accessibilityLabel("Scan a QR code")
                 }
                 Spacer()
                 ScrollView {
@@ -79,6 +82,9 @@ struct CatalogView: View {
             .padding(.horizontal)
             .padding(.top, 10)
             .navigationDestination(for: Int.self) { DetailView(pokemonID: $0, initialTab: initialTab) }
+            .navigationDestination(for: Route.self) { route in
+                switch route { case .scanner(let link): ScannerView(initialLink: link) }
+            }
             .task { await model.load(context: context) }
             .sheet(isPresented: $showsTypeFilter) { TypeFilterView(selectedTypes: $model.selectedTypes) }
         }

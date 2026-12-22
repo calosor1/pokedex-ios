@@ -51,6 +51,23 @@ final class PokemonRepository {
         return pokemons
     }
 
+    func scannedPokemon(_ value: String) async throws -> PokemonDetail {
+        guard let url = URL(string: value), url.scheme?.lowercased() == "https" else {
+            throw APIError.invalidQRCode
+        }
+        if url.host?.lowercased() == "mapi.cegeplabs.qc.ca" {
+            return try await detail(identifier: PokemonQRCode.identifier(from: url))
+        }
+        guard url.host?.lowercased() == "qrto.org", url.user == nil, url.password == nil else {
+            throw APIError.invalidQRCode
+        }
+        var request = URLRequest(url: url)
+        request.timeoutInterval = 10
+        let (_, response) = try await client.response(for: request)
+        guard let destination = response.url else { throw APIError.invalidQRCode }
+        return try await detail(identifier: PokemonQRCode.identifier(from: destination))
+    }
+
     private func checkSchoolAvailability() throws {
         guard Date() >= retrySchoolAfter else { throw APIError.serverUnavailable }
     }
