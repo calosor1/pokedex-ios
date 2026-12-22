@@ -7,10 +7,12 @@ struct CatalogView: View {
     @State private var model = CatalogModel()
     @State private var showsTypeFilter = false
     @State private var path: NavigationPath
+    private let initialTab: DetailView.DetailTab
 
-    init(initialPath: NavigationPath = NavigationPath(),
+    init(initialPath: NavigationPath = NavigationPath(), initialTab: DetailView.DetailTab = .about,
          showsTypeFilter: Bool = false) {
         _path = State(initialValue: initialPath)
+        self.initialTab = initialTab
         _showsTypeFilter = State(initialValue: showsTypeFilter)
     }
 
@@ -76,7 +78,7 @@ struct CatalogView: View {
             }
             .padding(.horizontal)
             .padding(.top, 10)
-            .navigationDestination(for: Int.self) { ContentUnavailableView("Pokémon #\($0)", systemImage: "sparkles") }
+            .navigationDestination(for: Int.self) { DetailView(pokemonID: $0, initialTab: initialTab) }
             .task { await model.load(context: context) }
             .sheet(isPresented: $showsTypeFilter) { TypeFilterView(selectedTypes: $model.selectedTypes) }
         }
