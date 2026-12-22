@@ -12,6 +12,7 @@ struct DetailView: View {
     enum DetailTab: String, CaseIterable {
         case about = "About"
         case stats = "Statistics"
+        case evolutions = "Evolutions"
     }
 
     init(pokemonID: Int, initialTab: DetailTab = .about) {
@@ -99,6 +100,7 @@ struct DetailView: View {
                     switch selectedTab {
                     case .about: AboutTab(detail: detail)
                     case .stats: StatisticsTab(detail: detail)
+                    case .evolutions: EvolutionTab(detail: detail)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)

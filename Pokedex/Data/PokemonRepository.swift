@@ -37,6 +37,20 @@ final class PokemonRepository {
         }
     }
 
+    func evolutions(for detail: PokemonDetail) async throws -> [Pokemon] {
+        var pokemons: [Pokemon] = []
+        for identifier in detail.evolutionChain {
+            try Task.checkCancellation()
+            let name = URL(string: identifier)?.lastPathComponent ?? identifier
+            let pokemon: Pokemon
+            if Date() < retrySchoolAfter { pokemon = try await publicAPI.card(identifier: name) }
+            else { pokemon = try await self.detail(identifier: name).pokemon }
+            if !pokemons.contains(where: { $0.id == pokemon.id }) { pokemons.append(pokemon) }
+        }
+        if !pokemons.contains(where: { $0.id == detail.id }) { pokemons.append(detail.pokemon) }
+        return pokemons
+    }
+
     private func checkSchoolAvailability() throws {
         guard Date() >= retrySchoolAfter else { throw APIError.serverUnavailable }
     }
