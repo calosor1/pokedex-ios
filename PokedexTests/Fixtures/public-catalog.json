@@ -1,0 +1,2586 @@
+[
+  {
+    "pokedex_id": 0,
+    "generation": 1,
+    "category": "Pokémon Bug",
+    "name": {
+      "fr": "MissingNo.",
+      "en": "MissingNo.",
+      "jp": "キャタピー"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/0/regular.png",
+      "shiny": null,
+      "gmax": null
+    },
+    "types": null,
+    "talents": null,
+    "stats": null,
+    "resistances": null,
+    "evolution": null,
+    "height": null,
+    "weight": null,
+    "egg_groups": null,
+    "sexe": null,
+    "catch_rate": null,
+    "level_100": null,
+    "formes": null
+  },
+  {
+    "pokedex_id": 1,
+    "generation": 1,
+    "category": "Pokémon Graine",
+    "name": {
+      "fr": "Bulbizarre",
+      "en": "Bulbasaur",
+      "jp": "フシギダネ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/1/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/1/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Plante",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/plante.png"
+      },
+      {
+        "name": "Poison",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/poison.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Engrais",
+        "tc": false
+      },
+      {
+        "name": "Chlorophylle",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spe_atk": 65,
+      "spe_def": 65,
+      "vit": 45
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 0.25
+      },
+      {
+        "name": "Feu",
+        "multiplier": 2
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 2
+      },
+      {
+        "name": "Combat",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 2
+      },
+      {
+        "name": "Psy",
+        "multiplier": 2
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 0.5
+      }
+    ],
+    "evolution": {
+      "pre": null,
+      "next": [
+        {
+          "pokedex_id": 2,
+          "name": "Herbizarre",
+          "condition": "Niveau 16"
+        },
+        {
+          "pokedex_id": 3,
+          "name": "Florizarre",
+          "condition": "Niveau 32"
+        }
+      ],
+      "mega": null
+    },
+    "height": "0,7 m",
+    "weight": "6,9 kg",
+    "egg_groups": [
+      "Monstrueux",
+      "Végétal"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1059862,
+    "formes": null
+  },
+  {
+    "pokedex_id": 2,
+    "generation": 1,
+    "category": "Pokémon Graine",
+    "name": {
+      "fr": "Herbizarre",
+      "en": "Ivysaur",
+      "jp": "フシギソウ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/2/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/2/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Plante",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/plante.png"
+      },
+      {
+        "name": "Poison",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/poison.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Engrais",
+        "tc": false
+      },
+      {
+        "name": "Chlorophylle",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 62,
+      "def": 63,
+      "spe_atk": 80,
+      "spe_def": 80,
+      "vit": 60
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 0.25
+      },
+      {
+        "name": "Feu",
+        "multiplier": 2
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 2
+      },
+      {
+        "name": "Combat",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 2
+      },
+      {
+        "name": "Psy",
+        "multiplier": 2
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 0.5
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 1,
+          "name": "Bulbizarre",
+          "condition": "Niveau 16"
+        }
+      ],
+      "next": [
+        {
+          "pokedex_id": 3,
+          "name": "Florizarre",
+          "condition": "Niveau 32"
+        }
+      ],
+      "mega": null
+    },
+    "height": "1,0 m",
+    "weight": "13,0 kg",
+    "egg_groups": [
+      "Monstrueux",
+      "Végétal"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1059862,
+    "formes": null
+  },
+  {
+    "pokedex_id": 3,
+    "generation": 1,
+    "category": "Pokémon Graine",
+    "name": {
+      "fr": "Florizarre",
+      "en": "Venusaur",
+      "jp": "フシギバナ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/shiny.png",
+      "gmax": {
+        "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/gmax-regular.png",
+        "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/gmax-shiny.png"
+      }
+    },
+    "types": [
+      {
+        "name": "Plante",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/plante.png"
+      },
+      {
+        "name": "Poison",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/poison.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Engrais",
+        "tc": false
+      },
+      {
+        "name": "Chlorophylle",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spe_atk": 100,
+      "spe_def": 100,
+      "vit": 80
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 0.25
+      },
+      {
+        "name": "Feu",
+        "multiplier": 2
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 2
+      },
+      {
+        "name": "Combat",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 2
+      },
+      {
+        "name": "Psy",
+        "multiplier": 2
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 0.5
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 1,
+          "name": "Bulbizarre",
+          "condition": "Niveau 16"
+        },
+        {
+          "pokedex_id": 2,
+          "name": "Herbizarre",
+          "condition": "Niveau 32"
+        }
+      ],
+      "next": null,
+      "mega": [
+        {
+          "orbe": "Florizarrite",
+          "sprites": {
+            "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/mega-regular.png",
+            "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/mega-shiny.png"
+          }
+        }
+      ]
+    },
+    "height": "2,0 m",
+    "weight": "100,0 kg",
+    "egg_groups": [
+      "Monstrueux",
+      "Végétal"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1059862,
+    "formes": null
+  },
+  {
+    "pokedex_id": 25,
+    "generation": 1,
+    "category": "Pokémon Souris",
+    "name": {
+      "fr": "Pikachu",
+      "en": "Pikachu",
+      "jp": "ピカチュウ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/25/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/25/shiny.png",
+      "gmax": {
+        "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/25/gmax-regular.png",
+        "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/25/gmax-shiny.png"
+      }
+    },
+    "types": [
+      {
+        "name": "Électrik",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/electrik.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Statik",
+        "tc": false
+      },
+      {
+        "name": "Paratonnerre",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 80,
+      "def": 50,
+      "spe_atk": 75,
+      "spe_def": 60,
+      "vit": 120
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 2
+      },
+      {
+        "name": "Vol",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 172,
+          "name": "Pichu",
+          "condition": "Bonheur"
+        }
+      ],
+      "next": [
+        {
+          "pokedex_id": 26,
+          "name": "Raichu",
+          "condition": "Pierre Foudre"
+        }
+      ],
+      "mega": null
+    },
+    "height": "0,4 m",
+    "weight": "6,0 kg",
+    "egg_groups": [
+      "Terrestre",
+      "Féerique"
+    ],
+    "sexe": {
+      "male": 50.0,
+      "female": 50.0
+    },
+    "catch_rate": 190,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 26,
+    "generation": 1,
+    "category": "Pokémon Souris",
+    "name": {
+      "fr": "Raichu",
+      "en": "Raichu",
+      "jp": "ライチュウ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/26/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/26/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Électrik",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/electrik.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Statik",
+        "tc": false
+      },
+      {
+        "name": "Paratonnerre",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spe_atk": 90,
+      "spe_def": 80,
+      "vit": 110
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 2
+      },
+      {
+        "name": "Vol",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 172,
+          "name": "Pichu",
+          "condition": "+1 Niveau + Bonheur"
+        },
+        {
+          "pokedex_id": 25,
+          "name": "Pikachu",
+          "condition": "Pierre Foudre"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "0,8 m",
+    "weight": "30,0 kg",
+    "egg_groups": [
+      "Terrestre",
+      "Féerique"
+    ],
+    "sexe": {
+      "male": 50.0,
+      "female": 50.0
+    },
+    "catch_rate": 75,
+    "level_100": 1000000,
+    "formes": [
+      {
+        "region": "alola",
+        "name": {
+          "fr": "Raichu d'Alola",
+          "en": "Alolan Raichu",
+          "jp": "アローラのライチュウ"
+        }
+      }
+    ]
+  },
+  {
+    "pokedex_id": 54,
+    "generation": 1,
+    "category": "Pokémon Canard",
+    "name": {
+      "fr": "Psykokwak",
+      "en": "Psyduck",
+      "jp": "コダック"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/54/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/54/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Eau",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/eau.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Moiteur",
+        "tc": false
+      },
+      {
+        "name": "Ciel Gris",
+        "tc": false
+      },
+      {
+        "name": "Glissade",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 52,
+      "def": 48,
+      "spe_atk": 65,
+      "spe_def": 50,
+      "vit": 55
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 2
+      },
+      {
+        "name": "Feu",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 2
+      },
+      {
+        "name": "Glace",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": null,
+      "next": [
+        {
+          "pokedex_id": 55,
+          "name": "Akwakwak",
+          "condition": "Niveau 33"
+        }
+      ],
+      "mega": null
+    },
+    "height": "0,8 m",
+    "weight": "19,6 kg",
+    "egg_groups": [
+      "Aquatique 1",
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 50.0,
+      "female": 50.0
+    },
+    "catch_rate": 190,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 55,
+    "generation": 1,
+    "category": "Pokémon Canard",
+    "name": {
+      "fr": "Akwakwak",
+      "en": "Golduck",
+      "jp": "ゴルダック"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/55/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/55/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Eau",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/eau.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Moiteur",
+        "tc": false
+      },
+      {
+        "name": "Ciel Gris",
+        "tc": false
+      },
+      {
+        "name": "Glissade",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 78,
+      "spe_atk": 95,
+      "spe_def": 80,
+      "vit": 85
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 2
+      },
+      {
+        "name": "Feu",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 2
+      },
+      {
+        "name": "Glace",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 54,
+          "name": "Psykokwak",
+          "condition": "Niveau 33"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "1,7 m",
+    "weight": "76,6 kg",
+    "egg_groups": [
+      "Aquatique 1",
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 50.0,
+      "female": 50.0
+    },
+    "catch_rate": 75,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 132,
+    "generation": 1,
+    "category": "Pokémon Morphing",
+    "name": {
+      "fr": "Métamorph",
+      "en": "Ditto",
+      "jp": "メタモン "
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/132/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/132/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Normal",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/normal.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Échauffement",
+        "tc": false
+      },
+      {
+        "name": "Imposteur",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 48,
+      "atk": 48,
+      "def": 48,
+      "spe_atk": 48,
+      "spe_def": 48,
+      "vit": 48
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 2
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 0
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": null,
+    "height": "0,3 m",
+    "weight": "4,0 kg",
+    "egg_groups": [
+      "Métamorph"
+    ],
+    "sexe": null,
+    "catch_rate": 35,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 133,
+    "generation": 1,
+    "category": "Pokémon Évolutif",
+    "name": {
+      "fr": "Évoli",
+      "en": "Eevee",
+      "jp": "イーブイ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/133/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/133/shiny.png",
+      "gmax": {
+        "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/133/gmax-regular.png",
+        "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/133/gmax-shiny.png"
+      }
+    },
+    "types": [
+      {
+        "name": "Normal",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/normal.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Fuite",
+        "tc": false
+      },
+      {
+        "name": "Adaptabilité",
+        "tc": false
+      },
+      {
+        "name": "Anticipation",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 75,
+      "def": 70,
+      "spe_atk": 65,
+      "spe_def": 85,
+      "vit": 75
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 2
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 0
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": null,
+      "next": [
+        {
+          "pokedex_id": 134,
+          "name": "Aquali",
+          "condition": "Pierre Eau"
+        },
+        {
+          "pokedex_id": 135,
+          "name": "Voltali",
+          "condition": "Pierre Foudre"
+        },
+        {
+          "pokedex_id": 136,
+          "name": "Pyroli",
+          "condition": "Pierre Feu"
+        },
+        {
+          "pokedex_id": 196,
+          "name": "Mentali",
+          "condition": "Bonheur + Jour + 1 niveau"
+        },
+        {
+          "pokedex_id": 197,
+          "name": "Noctali",
+          "condition": "Bonheur + Nuit + 1 niveau"
+        },
+        {
+          "pokedex_id": 470,
+          "name": "Phyllali",
+          "condition": "+1 Niveau vers Pierre Mousse (Avant EB+DEPS) / Pierre Plante / Proche d'une Roche Moussue (PLA)"
+        },
+        {
+          "pokedex_id": 471,
+          "name": "Givrali",
+          "condition": "+1 Niveau vers Pierre Glacée (Avant EB+DEPS) / Pierre Glace / Proche d'une Roche Gelée (PLA)"
+        },
+        {
+          "pokedex_id": 700,
+          "name": "Nymphali",
+          "condition": "2 coeurs d'affections Poké Récré / Poké Détente + 1 niveau avec une capacité Fée (Avant EB) / Bonheur + capacité Fée (Depuis EB sauf DEPS)"
+        }
+      ],
+      "mega": null
+    },
+    "height": "0,3 m",
+    "weight": "6,5 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 134,
+    "generation": 1,
+    "category": "Pokémon Bulleur",
+    "name": {
+      "fr": "Aquali",
+      "en": "Vaporeon",
+      "jp": "シャワーズ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/134/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/134/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Eau",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/eau.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Absorbe-Eau",
+        "tc": false
+      },
+      {
+        "name": "Hydratation",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 130,
+      "atk": 65,
+      "def": 60,
+      "spe_atk": 110,
+      "spe_def": 95,
+      "vit": 65
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 2
+      },
+      {
+        "name": "Feu",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 2
+      },
+      {
+        "name": "Glace",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Pierre Eau"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "1,0 m",
+    "weight": "29,0 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 135,
+    "generation": 1,
+    "category": "Pokémon Orage",
+    "name": {
+      "fr": "Voltali",
+      "en": "Jolteon",
+      "jp": "サンダース"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/135/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/135/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Électrik",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/electrik.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Absorbe-Volt",
+        "tc": false
+      },
+      {
+        "name": "Pied Véloce",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spe_atk": 110,
+      "spe_def": 95,
+      "vit": 130
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 2
+      },
+      {
+        "name": "Vol",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Pierre Foudre"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "0,8 m",
+    "weight": "24,5 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 136,
+    "generation": 1,
+    "category": "Pokémon Flamme",
+    "name": {
+      "fr": "Pyroli",
+      "en": "Flareon",
+      "jp": "ブースター"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/136/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/136/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Feu",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/feu.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Torche",
+        "tc": false
+      },
+      {
+        "name": "Cran",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spe_atk": 95,
+      "spe_def": 110,
+      "vit": 65
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Feu",
+        "multiplier": 0
+      },
+      {
+        "name": "Eau",
+        "multiplier": 2
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 2
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Roche",
+        "multiplier": 2
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 0.5
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Pierre Feu"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "0,9 m",
+    "weight": "25,0 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 172,
+    "generation": 2,
+    "category": "Pokémon Minisouris",
+    "name": {
+      "fr": "Pichu",
+      "en": "Pichu",
+      "jp": "ピチュー"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/172/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/172/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Électrik",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/electrik.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Statik",
+        "tc": false
+      },
+      {
+        "name": "Paratonnerre",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 20,
+      "atk": 40,
+      "def": 15,
+      "spe_atk": 35,
+      "spe_def": 35,
+      "vit": 60
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 2
+      },
+      {
+        "name": "Vol",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": null,
+      "next": [
+        {
+          "pokedex_id": 25,
+          "name": "Pikachu",
+          "condition": "Bonheur"
+        },
+        {
+          "pokedex_id": 26,
+          "name": "Raichu",
+          "condition": "Pierre Foudre"
+        }
+      ],
+      "mega": null
+    },
+    "height": "0,3 m",
+    "weight": "2,0 kg",
+    "egg_groups": null,
+    "sexe": {
+      "male": 50.0,
+      "female": 50.0
+    },
+    "catch_rate": 190,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 196,
+    "generation": 2,
+    "category": "Pokémon Soleil",
+    "name": {
+      "fr": "Mentali",
+      "en": "Espeon",
+      "jp": "エーフィ"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/196/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/196/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Psy",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/psy.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Synchro",
+        "tc": false
+      },
+      {
+        "name": "Miroir Magik",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spe_atk": 130,
+      "spe_def": 95,
+      "vit": 110
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 2
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 2
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 2
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Bonheur + Jour + 1 niveau + aucune capacité Fée"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "0,9 m",
+    "weight": "26,5 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 197,
+    "generation": 2,
+    "category": "Pokémon Lune",
+    "name": {
+      "fr": "Noctali",
+      "en": "Umbreon",
+      "jp": "ブラッキー"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/197/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/197/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Ténèbres",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/tenebres.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Synchro",
+        "tc": false
+      },
+      {
+        "name": "Attention",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 110,
+      "spe_atk": 60,
+      "spe_def": 130,
+      "vit": 65
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 2
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 0
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 2
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 2
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Bonheur + Nuit + 1 niveau + aucune capacité Fée"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "1,0 m",
+    "weight": "27,0 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 470,
+    "generation": 4,
+    "category": "Pokémon Verdoyant",
+    "name": {
+      "fr": "Phyllali",
+      "en": "Leafeon",
+      "jp": "リーフィア"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/470/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/470/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Plante",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/plante.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Feuille Garde",
+        "tc": false
+      },
+      {
+        "name": "Chlorophylle",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 110,
+      "def": 130,
+      "spe_atk": 60,
+      "spe_def": 65,
+      "vit": 95
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Feu",
+        "multiplier": 2
+      },
+      {
+        "name": "Eau",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Glace",
+        "multiplier": 2
+      },
+      {
+        "name": "Combat",
+        "multiplier": 1
+      },
+      {
+        "name": "Poison",
+        "multiplier": 2
+      },
+      {
+        "name": "Sol",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Vol",
+        "multiplier": 2
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 2
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 1
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Pierre Plante"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "1,0 m",
+    "weight": "25,5 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 471,
+    "generation": 4,
+    "category": "Pokémon Poudreuse",
+    "name": {
+      "fr": "Givrali",
+      "en": "Glaceon",
+      "jp": "グレイシア"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/471/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/471/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Glace",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/glace.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Rideau Neige",
+        "tc": false
+      },
+      {
+        "name": "Corps Gel",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 110,
+      "spe_atk": 130,
+      "spe_def": 95,
+      "vit": 65
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 2
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Combat",
+        "multiplier": 2
+      },
+      {
+        "name": "Poison",
+        "multiplier": 1
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 1
+      },
+      {
+        "name": "Roche",
+        "multiplier": 2
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 1
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 1
+      },
+      {
+        "name": "Acier",
+        "multiplier": 2
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "+1 Niveau Mont Lanakila / Pierre Glace (depuis EB)"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "0,8 m",
+    "weight": "25,9 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  },
+  {
+    "pokedex_id": 700,
+    "generation": 6,
+    "category": "Pokémon Attachant",
+    "name": {
+      "fr": "Nymphali",
+      "en": "Sylveon",
+      "jp": "ニンフィア"
+    },
+    "sprites": {
+      "regular": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/700/regular.png",
+      "shiny": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/700/shiny.png",
+      "gmax": null
+    },
+    "types": [
+      {
+        "name": "Fée",
+        "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/types/fee.png"
+      }
+    ],
+    "talents": [
+      {
+        "name": "Joli Sourire",
+        "tc": false
+      },
+      {
+        "name": "Peau Féérique",
+        "tc": true
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spe_atk": 110,
+      "spe_def": 130,
+      "vit": 60
+    },
+    "resistances": [
+      {
+        "name": "Normal",
+        "multiplier": 1
+      },
+      {
+        "name": "Plante",
+        "multiplier": 1
+      },
+      {
+        "name": "Feu",
+        "multiplier": 1
+      },
+      {
+        "name": "Eau",
+        "multiplier": 1
+      },
+      {
+        "name": "Électrik",
+        "multiplier": 1
+      },
+      {
+        "name": "Glace",
+        "multiplier": 1
+      },
+      {
+        "name": "Combat",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Poison",
+        "multiplier": 2
+      },
+      {
+        "name": "Sol",
+        "multiplier": 1
+      },
+      {
+        "name": "Vol",
+        "multiplier": 1
+      },
+      {
+        "name": "Psy",
+        "multiplier": 1
+      },
+      {
+        "name": "Insecte",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Roche",
+        "multiplier": 1
+      },
+      {
+        "name": "Spectre",
+        "multiplier": 1
+      },
+      {
+        "name": "Dragon",
+        "multiplier": 0
+      },
+      {
+        "name": "Ténèbres",
+        "multiplier": 0.5
+      },
+      {
+        "name": "Acier",
+        "multiplier": 2
+      },
+      {
+        "name": "Fée",
+        "multiplier": 1
+      }
+    ],
+    "evolution": {
+      "pre": [
+        {
+          "pokedex_id": 133,
+          "name": "Évoli",
+          "condition": "Bonheur + Nuit + 1 niveau + aucune capacité Fée"
+        }
+      ],
+      "next": null,
+      "mega": null
+    },
+    "height": "1,0 m",
+    "weight": "23,5 kg",
+    "egg_groups": [
+      "Terrestre"
+    ],
+    "sexe": {
+      "male": 87.5,
+      "female": 12.5
+    },
+    "catch_rate": 45,
+    "level_100": 1000000,
+    "formes": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "flavor_text_entries": [
+    {
+      "flavor_text": "While lulling its\nenemies with its\nvacant look, this\fwily POK\u00e9MON will\nuse psychokinetic\npowers.",
+      "language": {
+        "name": "en",
+        "url": "https://pokeapi.co/api/v2/language/9/"
+      },
+      "version": {
+        "name": "red",
+        "url": "https://pokeapi.co/api/v2/version/1/"
+      }
+    }
+  ],
+  "genera": [
+    {
+      "genus": "Duck Pok\u00e9mon",
+      "language": {
+        "name": "en",
+        "url": "https://pokeapi.co/api/v2/language/9/"
+      }
+    }
+  ]
+}
